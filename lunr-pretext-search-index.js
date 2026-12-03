@@ -406,6 +406,33 @@ var ptx_lunr_docs = [
   "body": "  Determine, with explanation, whether the graph below is planar.    a graph      "
 },
 {
+  "id": "HW11",
+  "level": "1",
+  "url": "HW11.html",
+  "type": "Section",
+  "number": "",
+  "title": "Homework 11",
+  "body": " Homework 11  Due Friday, December 11th    From the book: 7.16, 7.17, 10.10, 10.11, 10.12, 10.19     Determine, with explanation, whether the two tournaments below are isomorphic.   Two tournaments: and   a graph        "
+},
+{
+  "id": "hw11-ex-1",
+  "level": "2",
+  "url": "HW11.html#hw11-ex-1",
+  "type": "Exercise",
+  "number": "1",
+  "title": "",
+  "body": " From the book: 7.16, 7.17, 10.10, 10.11, 10.12, 10.19  "
+},
+{
+  "id": "hw11-ex-2",
+  "level": "2",
+  "url": "HW11.html#hw11-ex-2",
+  "type": "Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  Determine, with explanation, whether the two tournaments below are isomorphic.   Two tournaments: and   a graph      "
+},
+{
   "id": "Review1",
   "level": "1",
   "url": "Review1.html",
