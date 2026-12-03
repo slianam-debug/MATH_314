@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="HW11" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Homework 11</title>
+
+  <p><alert> Due Friday, December 11th </alert></p>
+
+  
+  
+<exercises xml:id="hw11-ex">
+<exercise>
+<p>
+    From the book: 7.16, 7.17, 10.10, 10.11, 10.12, 10.19
+</p>
+</exercise>
+
+<exercise>
+        <statement>
+      <p>
+   Determine, with explanation, whether the two tournaments below are isomorphic.  </p>
+<figure>
+  <caption>Two tournaments: <m>T_1</m> and <m>T_2</m></caption>
+  <image width="76%" xml:id="mytour">
+    <shortdescription>a graph</shortdescription>
+<latex-image >
+\begin{tikzpicture}[
+    vertex/.style={circle, draw, fill=white, 
+                   minimum size=6mm, inner sep=1pt},
+    edge/.style={-{Stealth[length=2.5mm,width=1.8mm]},
+                 semithick}
+]
+
+% First tournament
+\begin{scope}
+
+    \foreach \i in {0,...,6}{
+        \node[vertex] (v\i) at ({90-360*\i/7}:2.5cm)
+            {$\i$};
+    }
+
+    \foreach \i in {0,...,6}{
+        \foreach \k in {1,2,3}{
+            \pgfmathtruncatemacro{\j}{mod(\i+\k,7)}
+            \draw[edge] (v\i) -- (v\j);
+        }
+    }
+
+    \node at (0,-3.2) {$T_1$};
+
+\end{scope}
+
+% Second tournament
+\begin{scope}[xshift=6.5cm]
+
+    \foreach \i/\letter in {
+        0/a,1/b,2/c,3/d,4/e,5/f,6/g}{
+        \node[vertex] (w\i) at ({90-360*\i/7}:2.5cm)
+            {$\letter$};
+    }
+
+    \foreach \i in {0,...,6}{
+        \foreach \k in {1,2,4}{
+            \pgfmathtruncatemacro{\j}{mod(\i+\k,7)}
+            \draw[edge] (w\i) -- (w\j);
+        }
+    }
+
+    \node at (0,-3.2) {$T_2$};
+
+\end{scope}
+
+\end{tikzpicture}
+</latex-image>
+</image>
+</figure>
+</statement>
+</exercise>
+
+
+</exercises> 
+
+  
+</section>
